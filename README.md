@@ -16,10 +16,6 @@ Lightweight Python log agent built for high-throughput collection. Uses inotify 
 Terraform-provisioned AWS VPC segmented into three /26 subnets, with a public Bastion, a private application host and an adversarial instance used to empirically validate isolation. Dual-layer defense with Security Groups and stateless NACLs. CI/CD via GitHub Actions using OIDC/STS keyless authentication, S3 remote backend and Trivy IaC scanning with SARIF output to the GitHub Security tab.  
 `Terraform` `AWS VPC` `IaC` `GitHub Actions` `OIDC/STS` `Trivy` `NACLs` `Security Groups`
 
-**[Project AOC — Ansible Open Configuration](https://github.com/Theo-Panella/Project_AOC)**  
-Mass workstation provisioning via Ansible: SSH hardening, UFW rules, RDP access, LightDM/Systemd configuration and Node.js deployment — all idempotent, with secrets managed through Ansible Vault.  
-`Ansible` `Ansible Vault` `Linux` `Node.js` `Shell Script`
-
 ---
 
 ## Stack
